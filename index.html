@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlowMagro - Produits Médicaux</title>
+    <link rel="stylesheet" href="page.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <!-- Insére le logo -->
+                <img src="Logo.png.jpg" alt="FlowMagro Logo" class="logo-img">
+            </div>
+            <button class="mobile-menu-btn">☰</button>
+            <nav>
+                <ul>
+                    <li><a href="#">Link One</a></li>
+                    <li><a href="#">Link Two</a></li>
+                    <li><a href="#">Link Three</a></li>
+                    <li><a href="#">Link Four</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon">
+                <span>🛒</span>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section avec image de fond panoramique -->
+    <section class="hero">
+        <!-- Image de fond panoramique -->
+        <div class="hero-background">
+            <!-- Insére l'image panoramique ici -->
+            <img src="panoramic-background.jpg" alt="Background panoramique" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1>Project name</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nec placerat eom. Aliquam molestie quam vel elit imperdiet, ut feugiat est commodo.</p>
+            <div class="tags">
+                <span class="tag">Tag one</span>
+                <span class="tag">Tag two</span>
+                <span class="tag">Tag three</span>
+            </div>
+            <button class="cta-button">Let's go</button>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="search-wrapper">
+            <div class="search-header">
+                <h2>Find what you need</h2>
+                <p>Search through our catalog of medical products</p>
+            </div>
+            <div class="search-container">
+                <div class="search-input-group">
+                    <input type="text" class="search-input" placeholder="Search products, categories, brands...">
+                    <button class="search-button">
+                        🔍 Search
+                    </button>
+                </div>
+                <div class="search-actions">
+                    <button class="action-button secondary">Advanced Search</button>
+                    <button class="action-button primary">Let's go</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <h2>Here's a medium-length product list headline</h2>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <!-- Insére l'image du produit -->
+                    <img src="grenouille.png" alt="Seringue Grenouille" class="product-img">
+                </div>
+                <div class="product-info">
+                    <h3>Seringue Grenouille</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <div class="product-price">15,99 €</div>
+                    <button class="add-to-cart" data-product="Seringue Grenouille" data-price="15.99">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <!-- Insére l'image du produit -->
+                    <img src="ur.png" alt="Test urinaire cystite-SEJOY" class="product-img">
+                </div>
+                <div class="product-info">
+                    <h3>Test urinaire cystite-SEJOY</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <div class="product-price">12,50 €</div>
+                    <button class="add-to-cart" data-product="Test urinaire cystite-SEJOY" data-price="12.50">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <!-- Insére l'image du produit -->
+                    <img src="test-antigenique .png" alt="Test antigénique Combo 2 en 1- Grippe/Covid-SEJOY" class="product-img">
+                </div>
+                <div class="product-info">
+                    <h3>Test antigénique Combo 2 en 1- Grippe/Covid-SEJOY</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <div class="product-price">24,99 €</div>
+                    <button class="add-to-cart" data-product="Test antigénique Combo 2 en 1- Grippe/Covid-SEJOY" data-price="24.99">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <!-- Insére l'image du produit -->
+                    <img src="pack.png" alt="Pack découverte - French Pharma" class="product-img">
+                </div>
+                <div class="product-info">
+                    <h3>Pack découverte - French Pharma</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <div class="product-price">35,00 €</div>
+                    <button class="add-to-cart" data-product="Pack découverte - French Pharma" data-price="35.00">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <!-- Insére l'image du produit -->
+                    <img src="covid.png" alt="Test antigénique covid - SEJOY" class="product-img">
+                </div>
+                <div class="product-info">
+                    <h3>Test antigénique covid - SEJOY</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <div class="product-price">18,75 €</div>
+                    <button class="add-to-cart" data-product="Test antigénique covid - SEJOY" data-price="18.75">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <!-- Insére l'image du produit -->
+                    <img src="seringue-lapin.png" alt="Seringue Lapin" class="product-img">
+                </div>
+                <div class="product-info">
+                    <h3>Seringue Lapin</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <div class="product-price">14,25 €</div>
+                    <button class="add-to-cart" data-product="Seringue Lapin" data-price="14.25">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="show-more">
+            <button class="show-more-btn">Show more</button>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Votre Panier</h3>
+                <button class="close-cart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- Les articles du panier seront ajoutés ici dynamiquement -->
+            </div>
+            <div class="cart-total">
+                <strong>Total: <span id="cartTotal">0.00</span>€</strong>
+            </div>
+            <div class="cart-actions">
+                <button class="checkout-btn">Commander</button>
+                <button class="clear-cart-btn">Vider le panier</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Newsletter Section améliorée -->
+    <section class="newsletter">
+        <div class="newsletter-wrapper">
+            <div class="newsletter-logo-section">
+                <div class="newsletter-logo">
+                    <!-- Insére le logo du bas ici -->
+                    <img src="Logo.png.jpg" alt="FlowMagro Logo" class="logo-img">
+                </div>
+                <h3>FlowMagro</h3>
+            </div>
+            <div class="newsletter-content">
+                <h2>Join our newsletter to stay up to date on freshness and releases.</h2>
+                <div class="newsletter-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="email" placeholder="Enter your email address" required>
+                            <button type="submit" class="subscribe-btn">Subscribe</button>
+                        </div>
+                    </form>
+                    <p class="privacy-note">
+                        By subscribing you agree with our <a href="#">Privacy Policy</a> and provide consent to receive updates from our company.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-wrapper">
+            <div class="footer-main">
+                <div class="footer-column">
+                    <h4>Column 1</h4>
+                    <ul>
+                        <li><a href="#">Link One</a></li>
+                        <li><a href="#">Link Two</a></li>
+                        <li><a href="#">Link Three</a></li>
+                        <li><a href="#">Link Four</a></li>
+                        <li><a href="#">Link Five</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Column 2</h4>
+                    <ul>
+                        <li><a href="#">Link Six</a></li>
+                        <li><a href="#">Link Seven</a></li>
+                        <li><a href="#">Link Eight</a></li>
+                        <li><a href="#">Link Nine</a></li>
+                        <li><a href="#">Link Ten</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Follow us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <!-- Insére l'icône LinkedIn -->
+                            <div class="social-icon-wrapper">
+                                <img src="link.png" alt="LinkedIn" class="social-icon">
+                            </div>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <!-- Insére l'icône Facebook -->
+                            <div class="social-icon-wrapper">
+                                <img src="facebook.png" alt="Facebook" class="social-icon">
+                            </div>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <!-- Insére l'icône YouTube -->
+                            <div class="social-icon-wrapper">
+                                <img src="tube.png" alt="YouTube" class="social-icon">
+                            </div>
+                            <span>YouTube</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    © 2025 FlowMagro. All rights reserved.
+                </div>
+                <div class="footer-links">
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Cookie Policy</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
